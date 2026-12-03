@@ -1,0 +1,12 @@
+# Changelog
+
+All notable changes to `chhankitek` will be documented in this file.
+
+## [0.1.0] - 2026-12-03
+
+### Added
+- Strongly-typed Khmer Lunar Calendar (Chhankitek) domain model: `LunarMonth`, `SolarMonth`, `MoonPhase`, `KhmerWeekday`, `Zodiac`, `Sak`, `LeapType`, `LunarDay`, `KhmerLunarDate`, `KhmerNewYear`, and `SoriyatraLerngSak`.
+- Fast calendar calculations (`to_khmer_lunar_date`, `to_khmer_lunar_dates`, `month_dates`, `khmer_new_year`, `visakha_bochea`, `meak_bochea`, `pchum_ben`, `water_festival`) with in-process year-anchor caching.
+- `KhmerDateExt` extension trait for `jiff` (`ZonedDateTime`, `Timestamp`, `civil::Date`) and `ToKhmerNumerals` for integers and strings.
+- Holy day and moon phase helpers on `KhmerLunarDate`: `is_holy_day()`, `is_full_moon()`, `is_new_moon()`, and `days_in_month()`.
+- Laravel for Rust (`laravel-rust` 0.1) integration behind the default `laravel` feature: `ChhankitekServiceProvider`, `ChhankitekConfig`, injectable `Chhankitek` service, `chhankitek:today` and `chhankitek:new-year` console commands, and opt-in `minijinja` template filters.
