@@ -44,7 +44,7 @@ Application::configure()
 
 ```toml
 [dependencies]
-chhankitek = { version = "0.1", default-features = false, features = ["serde"] }
+chhankitek = { version = "0.2", default-features = false, features = ["serde"] }
 ```
 
 | Feature | Default | Description |
