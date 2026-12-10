@@ -2,6 +2,11 @@
 
 All notable changes to `chhankitek` will be documented in this file.
 
+## [0.3.0] - 2026-12-10
+
+### Changed
+- Upgraded `laravel-rust` dependency from `0.2` to `0.3`.
+
 ## [0.2.0] - 2026-12-04
 
 ### Changed
