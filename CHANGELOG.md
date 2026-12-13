@@ -2,6 +2,11 @@
 
 All notable changes to `chhankitek` will be documented in this file.
 
+## [0.3.1] - 2026-12-13
+
+### Changed
+- Expanded `README.md` and crate-level `docs.rs` documentation with requirements, feature flags, pure Rust and Laravel for Rust examples, full API reference tables, caching/configuration guide, and Khmer Lunar Calendar reference tables.
+
 ## [0.3.0] - 2026-12-10
 
 ### Changed
